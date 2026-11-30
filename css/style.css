@@ -25,3 +25,246 @@
 body { 
   
 }
+
+/* ==========================================================================
+   SEÇÃO "COMO ATUAMOS"  (Maurício)
+   Usa as variáveis de cores do style.css (--color-sage, --color-gold...),
+   então este arquivo precisa ser carregado DEPOIS dele no index.html.
+   Todas as regras começam com ".atuacao" para não afetar as outras seções.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&display=swap');
+
+
+/* ----------------------------------------------------------
+   1. A SEÇÃO (fundo verde-sálvia)
+   ---------------------------------------------------------- */
+.atuacao {
+  --fonte-titulo: 'Playfair Display', Georgia, serif;
+  --fonte-texto: 'Inter', Arial, sans-serif;
+
+  background-color: var(--color-sage);
+  color: var(--color-navy);
+  font-family: var(--fonte-texto);
+  line-height: 1.4;
+  padding: 70px 24px 85px;
+}
+
+/* Caixa central que limita a largura do conteúdo */
+.atuacao .container {
+  max-width: 890px;
+  margin: 0 auto;
+}
+
+
+/* ----------------------------------------------------------
+   2. TÍTULO E SUBTÍTULO
+   ---------------------------------------------------------- */
+.atuacao .titulo-secao {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.9rem;
+  margin-bottom: 16px;
+}
+
+.atuacao .titulo-secao--centro {
+  text-align: center;
+}
+
+.atuacao__subtitulo {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-bottom: 32px;
+}
+
+
+/* ----------------------------------------------------------
+   3. GRADE DOS CARTÕES (3 colunas iguais)
+   ---------------------------------------------------------- */
+.atuacao__cartoes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+
+/* ----------------------------------------------------------
+   4. CADA CARTÃO
+   ---------------------------------------------------------- */
+.atuacao .cartao {
+  background-color: var(--color-cream);
+  border: 1px solid var(--color-stone);
+  border-radius: 12px;
+  padding: 24px;
+  min-height: 217px;
+}
+
+/* Bolinha dourada que guarda o ícone */
+.atuacao .cartao__icone {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.atuacao .cartao__icone img {
+  width: 20px;
+  height: 20px;
+}
+
+.atuacao .cartao__titulo {
+  font-family: var(--fonte-titulo);
+  font-weight: 500;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.atuacao .cartao__texto {
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+
+/* ----------------------------------------------------------
+   5. ANIMAÇÃO DOS CARTÕES (só liga se o JavaScript funcionar)
+   ---------------------------------------------------------- */
+.js-animacao .atuacao .cartao {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.js-animacao .atuacao .cartao.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Respeita quem desativou animações no aparelho */
+@media (prefers-reduced-motion: reduce) {
+  .js-animacao .atuacao .cartao {
+    transition: none;
+  }
+}
+
+
+/* ----------------------------------------------------------
+   6. RESPONSIVO (telas menores)
+   ---------------------------------------------------------- */
+@media (max-width: 800px) {
+  .atuacao__cartoes {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .atuacao .cartao {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .atuacao {
+    padding: 48px 20px 56px;
+  }
+
+  .atuacao .titulo-secao {
+    font-size: 1.6rem;
+  }
+}
+
+
+
+/* ==========================================================================
+   SEÇÃO "SOBRE NÓS"  (Maurício)
+   Usa as variáveis de cores do style.css, então precisa ser carregado
+   DEPOIS dele no index.html.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&display=swap');
+
+
+/* ----------------------------------------------------------
+   1. A SEÇÃO
+   ---------------------------------------------------------- */
+.section-sobre-nos {
+  --fonte-titulo: 'Playfair Display', Georgia, serif;
+  --fonte-texto: 'Inter', Arial, sans-serif;
+
+  background-color: var(--color-cream);
+  color: var(--color-navy);
+  font-family: var(--fonte-texto);
+  line-height: 1.4;
+  padding: 75px 24px;
+}
+
+
+/* ----------------------------------------------------------
+   2. GRADE DE DUAS COLUNAS: texto (menor) e imagem (maior)
+   ---------------------------------------------------------- */
+.sobre__grade {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 80px;
+  align-items: center;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+
+/* ----------------------------------------------------------
+   3. TEXTO
+   ---------------------------------------------------------- */
+.sobre__titulo {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.9rem;
+  margin-bottom: 16px;
+}
+
+.sobre__texto p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.sobre__frase {
+  margin-top: 16px;
+  font-family: var(--fonte-titulo);
+  font-style: italic;
+  color: var(--color-sage);
+}
+
+
+/* ----------------------------------------------------------
+   4. IMAGEM
+   ---------------------------------------------------------- */
+.sobre__imagem img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+
+/* ----------------------------------------------------------
+   5. RESPONSIVO
+   ---------------------------------------------------------- */
+@media (max-width: 800px) {
+  .sobre__grade {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-sobre-nos {
+    padding: 48px 20px;
+  }
+
+  .sobre__titulo {
+    font-size: 1.6rem;
+  }
+}
