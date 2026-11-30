@@ -1,24 +1,42 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Recanto Sagrado Coração de Jesus | Acolhimento, fé e cuidado em Fortaleza</title>
-  <meta name="description" content="Espaço de acolhimento, cuidado e solidariedade no Benfica, em Fortaleza. Acolhemos mulheres idosas e apoiamos pessoas em situação de rua.">
+  <meta name="description"
+    content="Espaço de acolhimento, cuidado e solidariedade no Benfica, em Fortaleza. Acolhemos mulheres idosas e apoiamos pessoas em situação de rua.">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-  <!-- ========== NAVBAR ==========  Guilherme --> 
+  <!-- ========== NAVBAR ==========  Guilherme -->
   <header class="navbar">
-    
+    <div class="navbar__logo-section">
+      <img src="assets/icons/recanto-sagrado-coracao-logo.svg" alt="Logo Recanto Sagrado de Jesus" class="navbar__logo">
+      <h2 class="navbar__titulo">Recanto Sagrado<br>Coração de Jesus</h2>
+    </div>
+    <nav class="navbar__nav-section">
+      <a href="" class="navbar__link">Inicio</a>
+      <a href="" class="navbar__link">Sobre nós</a>
+      <a href="" class="navbar__link">Como atuamos</a>
+      <a href="" class="navbar__link">Contato</a>
+    </nav>
+    <div class="navbar__cta-section">
+      <button class="navbar__cta">Quero ajudar</button>
+    </div>
+    <!-- <div class="navbar__menu-section">
+      <img src="" alt="">
+    </div> -->
   </header>
 
   <main>
 
     <!-- ========== INÍCIO ========== Rafael -->
     <section class="section-inicial">
-      
+
     </section>
 
     <!-- ========== SOBRE NÓS ========== Felipe -->
@@ -102,17 +120,136 @@
     </section>
 
     <!-- ========== COMO AJUDAR ========== Gustavo -->
-    <section class="section-como-ajudar">
-      
+    <section class="ajuda">
+
+      <!-- 1! div principal -->
+      <div class="titulo">
+        <span class="subtitulo">FAÇA PARTE DESSA MISSÃO</span>
+
+        <h1>Como ajudar o Recanto?</h1>
+
+        <p>
+          Sua contribuição faz a diferença.
+          Existem várias maneiras de apoiar nossa missão
+          e transformar vidas.
+        </p>
+      </div>
+
+      <!-- 2! div principal -->
+      <div class="cards">
+
+        <!-- PIX -->
+        <div class="card">
+          <div class="icone">♡</div>
+
+          <h2>Doação via PIX</h2>
+
+          <p>
+            Contribua de maneira rápida, prática e segura.
+            Qualquer valor pode fazer a diferença.
+          </p>
+
+          <button onclick="mostrarPix()">
+            Fazer doação
+          </button>
+        </div>
+
+        <!-- CARTÃO -->
+        <div class="card">
+          <div class="icone">▣</div>
+
+          <h2>Cartão de crédito</h2>
+
+          <p>
+            Ajude com uma contribuição utilizando
+            seu cartão de crédito.
+          </p>
+
+          <button onclick="mostrarCartao()">
+            Contribuir
+          </button>
+        </div>
+
+        <!-- MATERIAIS -->
+        <div class="card">
+          <div class="icone">♧</div>
+
+          <h2>Doações de materiais</h2>
+
+          <p>
+            Doe alimentos, roupas, produtos de higiene
+            e outros itens necessários.
+          </p>
+
+          <button onclick="mostrarMateriais()">
+            Saiba mais
+          </button>
+        </div>
+
+        <!-- VOLUNTARIADO -->
+        <div class="card">
+          <div class="icone">♡</div>
+
+          <h2>Seja voluntário</h2>
+
+          <p>
+            Doe seu tempo, carinho e dedicação
+            para ajudar quem precisa.
+          </p>
+
+          <button onclick="mostrarVoluntario()">
+            Quero ajudar
+          </button>
+        </div>
+
+      </div>
+
+      <!-- MENSAGEM FINAL -->
+      <div class="mensagem">
+        <h2>Pequenos gestos podem transformar vidas.</h2>
+
+        <p>
+          Agradecemos por fazer parte dessa corrente
+          de solidariedade.
+        </p>
+      </div>
+
     </section>
 
   </main>
 
   <!-- ========== RODAPÉ ========== Guilherme -->
   <footer class="footer">
-    
+    <section class="footer__section-topo">
+      <div class="footer__div-titulo">
+        <h4 class="footer__titulo">Recanto Sagrado<br>Coração de Jesus</h4>
+        <p class="footer__subtitulo">Acolhimento, fé e cuidado para cada pessoa.</p>
+      </div>
+      <div class="footer__div-lista">
+        <p class="footer__list-header">Contato</p>
+        <p class="footer__list-text">Av. da Universidade, 3106</p>
+        <p class="footer__list-text">(85) 3281-4139</p>
+        <p class="footer__list-text">ssocialrecanto@gmail.com</p>
+      </div>
+      <div class="footer__div-lista">
+        <p class="footer__list-header">links rápidos</p>
+        <a class="footer__list-text">Início</a>
+        <a class="footer__list-text">Sobre nós</a>
+        <a class="footer__list-text">Como atuamos</a>
+        <a class="footer__list-text">Como ajudar</a>
+      </div>
+      <div class="footer__div-lista">
+        <p class="footer__list-header">Localização</p>
+        <p class="footer__list-text">Benfica, Fortaleza — CE</p>
+      </div>
+    </section>
+    <div class="footer__division-line"></div>
+    <section class="footer__section-baixo">
+      <p>© 2026 Recanto Sagrado Coração de Jesus. Todos os direitos reservados.</p>
+    </section>
   </footer>
 
   <script src="js/main.js"></script>
 </body>
+
 </html>
