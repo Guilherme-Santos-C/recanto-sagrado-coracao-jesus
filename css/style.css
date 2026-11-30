@@ -209,3 +209,175 @@ body {
   padding: 1rem 0;
   color: var(--color-sage);
 }
+
+/* BEGIN OF Gustavo */
+/* SEÇÃO PRINCIPAL */
+
+.ajuda {
+    padding: 65px 8%;
+    background-color: var(--color-sage-light);
+}
+
+/* TÍTULO */
+
+.titulo {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+    font-family: 'Space Grotesk';
+}
+
+.subtitulo {
+    color: #A48724;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    font-family: 'Space Grotesk';
+
+}
+
+.titulo h1 {
+    font-size: 34px;
+    margin: 12px 0;
+    font-family: 'Space Grotesk';
+
+}
+
+.titulo p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #596354;
+    font-family: 'Inter';
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    max-width: 1150px;
+    margin: auto;
+    font-family: 'Inter';
+
+}
+
+.card {
+    background-color: #FAF9F6;
+    padding: 27px 22px;
+    border-radius: 12px;
+    transition: 0.3s;
+    border: 1px solid #e5e4dc;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(28, 39, 65, 0.10);
+}
+
+/* ÍCONES */
+
+.icone {
+    width: 43px;
+    height: 43px;
+    background-color: #D5AA25;
+    color: #1C2741;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+/* TEXTOS DOS CARDS */
+
+.card h2 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #596354;
+    min-height: 83px;
+}
+
+/* BOTÕES */
+
+.card button {
+    background-color: #1C2741;
+    color: white;
+    border: none;
+
+    padding: 11px 17px;
+    border-radius: 25px;
+
+    cursor: pointer;
+    margin-top: 15px;
+
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background-color: #D5AA25;
+    color: #1C2741;
+}
+
+/* MENSAGEM FINAL */
+
+.mensagem {
+    text-align: center;
+    margin-top: 65px;
+}
+
+.mensagem h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+    font-family: 'Space Grotesk';
+}
+
+.mensagem p {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #596354;
+    font-family: 'Space Grotesk';
+
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .ajuda {
+        padding: 45px 6%;
+    }
+
+    .titulo h1 {
+        font-size: 27px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card p {
+        min-height: auto;
+    }
+
+}
+/* END OF Gustavo */
