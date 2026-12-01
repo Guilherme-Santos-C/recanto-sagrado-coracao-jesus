@@ -623,3 +623,99 @@ body {
 
 }
 /* END OF Gustavo */
+
+
+/* ==========================================================================
+   INICIO CSS MAURICIO
+  ========================================================================== */
+  
+  
+/* ==========================================================================
+   SEÇÃO "INICIO"  (Maurício)
+    ========================================================================== */
+
+/* ==========================================================================
+   1. titulo
+    ========================================================================== */
+
+ /* ==========================================================================
+   SEÇÃO "INÍCIO" (hero)
+   ========================================================================== */
+.section-inicial {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  font-family: 'Inter', Arial, sans-serif;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  padding: 80px 24px 110px;
+}
+
+.inicio__conteudo {
+  max-width: 700px;
+}
+
+.inicio__titulo {
+  font-family: 'Space Grotesk';
+  font-weight: 500;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.inicio__texto {
+  max-width: 400px;
+  margin: 0 auto 28px;
+  font-family: 'Inter';
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.inicio__botoes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.inicio__botao {
+  display: inline-block;
+  padding: 11px 24px;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.inicio__botao--conheça {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-navy);
+}
+
+.inicio__botao--como-atuamos {
+  background-color: transparent;
+  border-color: var(--color-white);
+  color: var(--color-white);
+}
+
+.inicio__botao:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+@media (max-width: 480px) {
+  .section-inicial {
+    min-height: auto;
+    padding: 56px 20px 72px;
+  }
+
+  .inicio__botoes {
+    flex-direction: column;
+    align-items: center;
+  }
+}
