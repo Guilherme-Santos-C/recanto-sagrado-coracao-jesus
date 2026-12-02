@@ -757,3 +757,48 @@ body {
     align-items: center;
   }
 }
+
+
+.inicio__titulo-div {
+  margin-top: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-cream);
+  font-family: 'Space Grotesk';
+  font-size: 20px;
+}
+
+.links__lista-div {
+  margin-top: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+}
+
+.links__lista-div ul li {
+  margin-top: 1rem;
+}
+
+.links__lista-div ul li a:hover {
+  color: var(--color-gold); 
+}
+
+.links__lista-div ul li a {
+  color: var(--color-cream);
+  font-family: 'Space Grotesk';
+}
+
+.links__lista-div ul li::marker {
+  color: var(--color-cream);
+  font-size: 1.2em; 
+}
+
+.sobre__titulo {
+  font-family: "Space Grotesk";
+}
+
+.sobre__texto p {
+  font-family: "Inter";
+}
